@@ -57,79 +57,80 @@ The global **Security Threat Intelligence** market is estimated at **$15B–$18B
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Nuclei (projectdiscovery/nuclei)](https://github.com/projectdiscovery/nuclei)** [![GitHub stars](https://img.shields.io/github/stars/projectdiscovery/nuclei?style=social&color=white)](https://github.com/projectdiscovery/nuclei/stargazers)  
+- **[Nuclei (projectdiscovery/nuclei)](https://github.com/projectdiscovery/nuclei)** [![GitHub_Stars](https://img.shields.io/github/stars/projectdiscovery/nuclei?style=social&color=white)](https://github.com/projectdiscovery/nuclei/stargazers)  
   Fast, template-driven open-source vulnerability and attack-surface scanner powered by thousands of community YAML templates for newly disclosed CVEs and exposures.
 
-- **[Masscan (obertdavidgraham/masscan)](https://github.com/robertdavidgraham/masscan)** [![GitHub stars](https://img.shields.io/github/stars/robertdavidgraham/masscan?style=social&color=white)](https://github.com/robertdavidgraham/masscan/stargazers)  
+- **[Masscan (
+obertdavidgraham/masscan)](https://github.com/robertdavidgraham/masscan)** [![GitHub_Stars](https://img.shields.io/github/stars/robertdavidgraham/masscan?style=social&color=white)](https://github.com/robertdavidgraham/masscan/stargazers)  
   Asynchronous TCP port scanner engineered for internet-scale port discovery and service banner enumeration at millions of packets per second.
 
-- **[SpiderFoot (smicallef/spiderfoot)](https://github.com/smicallef/spiderfoot)** [![GitHub stars](https://img.shields.io/github/stars/smicallef/spiderfoot?style=social&color=white)](https://github.com/smicallef/spiderfoot/stargazers)  
+- **[SpiderFoot (smicallef/spiderfoot)](https://github.com/smicallef/spiderfoot)** [![GitHub_Stars](https://img.shields.io/github/stars/smicallef/spiderfoot?style=social&color=white)](https://github.com/smicallef/spiderfoot/stargazers)  
   Comprehensive open-source OSINT and attack-surface reconnaissance automation tool integrating 200+ modules for domains, IPs, leaks, and threat feeds.
 
-- **[Wazuh (wazuh/wazuh)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh (wazuh/wazuh)](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Unified open-source XDR and SIEM platform ingesting MISP, AlienVault OTX, and VirusTotal threat intel to detect endpoint compromises.
 
-- **[CrowdSec (crowdsecurity/crowdsec)](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec (crowdsecurity/crowdsec)](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Collaborative, open-source behavior-based intrusion prevention system and crowdsourced IP reputation network sharing real-time attacker signals globally.
 
-- **[Subfinder (projectdiscovery/subfinder)](https://github.com/projectdiscovery/subfinder)** [![GitHub stars](https://img.shields.io/github/stars/projectdiscovery/subfinder?style=social&color=white)](https://github.com/projectdiscovery/subfinder/stargazers)  
+- **[Subfinder (projectdiscovery/subfinder)](https://github.com/projectdiscovery/subfinder)** [![GitHub_Stars](https://img.shields.io/github/stars/projectdiscovery/subfinder?style=social&color=white)](https://github.com/projectdiscovery/subfinder/stargazers)  
   High-speed open-source subdomain discovery tool used to build self-hosted external attack surface inventories.
 
-- **[Sigma (SigmaHQ/sigma)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+- **[Sigma (SigmaHQ/sigma)](https://github.com/SigmaHQ/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Generic, vendor-agnostic open-source signature format and rule repository enabling threat hunters to convert threat intelligence into SIEM queries (Splunk, Elastic, Sentinel).
 
-- **[OpenCTI (OpenCTI-Platform/opencti)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+- **[OpenCTI (OpenCTI-Platform/opencti)](https://github.com/OpenCTI-Platform/opencti)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
   Modern, graph-backed open-source Threat Intelligence Platform built on STIX 2.1 standards with 200+ connectors for MITRE ATT&CK, VirusTotal, Shodan, MISP, and SIEMs.
 
-- **[YARA (VirusTotal/yara)](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
+- **[YARA (VirusTotal/yara)](https://github.com/VirusTotal/yara)** [![GitHub_Stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
   The pattern-matching swiss-army knife for malware researchers for high-speed binary classification and threat hunting across files and memory.
 
-- **[Maltrail (stamparm/maltrail)](https://github.com/stamparm/maltrail)** [![GitHub stars](https://img.shields.io/github/stars/stamparm/maltrail?style=social&color=white)](https://github.com/stamparm/maltrail/stargazers)  
+- **[Maltrail (stamparm/maltrail)](https://github.com/stamparm/maltrail)** [![GitHub_Stars](https://img.shields.io/github/stars/stamparm/maltrail?style=social&color=white)](https://github.com/stamparm/maltrail/stargazers)  
   Lightweight open-source malicious traffic detection system leveraging public blacklists, static trails, and heuristic C2 detection.
 
-- **[Zeek (zeek/zeek)](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+- **[Zeek (zeek/zeek)](https://github.com/zeek/zeek)** [![GitHub_Stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
   Deep network security monitoring extracting rich protocol metadata (DNS, TLS/JA4, HTTP) to hunt for C2 beaconing.
 
-- **[MITRE Caldera (mitre/caldera)](https://github.com/mitre/caldera)** [![GitHub stars](https://img.shields.io/github/stars/mitre/caldera?style=social&color=white)](https://github.com/mitre/caldera/stargazers)  
+- **[MITRE Caldera (mitre/caldera)](https://github.com/mitre/caldera)** [![GitHub_Stars](https://img.shields.io/github/stars/mitre/caldera?style=social&color=white)](https://github.com/mitre/caldera/stargazers)  
   Open-source automated adversary emulation and purple-team platform built on MITRE ATT&CK to validate whether defenses detect real-world threat intel TTPs.
 
-- **[Suricata (OISF/suricata)](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata (OISF/suricata)](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance open-source network IDS/IPS consuming Emerging Threats and MISP IOC rulesets in real time.
 
-- **[MISP (MISP/MISP)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+- **[MISP (MISP/MISP)](https://github.com/MISP/MISP)** [![GitHub_Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
   Industry-standard open-source Threat Intelligence Platform (TIP) for storing, correlating, sharing, and exporting IOCs, STIX/TAXII feeds, and MITRE ATT&CK mappings.
 
-- **[ZMap (zmap/zmap)](https://github.com/zmap/zmap)** [![GitHub stars](https://img.shields.io/github/stars/zmap/zmap?style=social&color=white)](https://github.com/zmap/zmap/stargazers)  
+- **[ZMap (zmap/zmap)](https://github.com/zmap/zmap)** [![GitHub_Stars](https://img.shields.io/github/stars/zmap/zmap?style=social&color=white)](https://github.com/zmap/zmap/stargazers)  
   Ultra-fast open-source single-packet network scanner capable of surveying the entire IPv4 address space in minutes for internet-wide threat research.
 
-- **[IntelOwl (intelowlproject/IntelOwl)](https://github.com/intelowlproject/IntelOwl)** [![GitHub stars](https://img.shields.io/github/stars/intelowlproject/IntelOwl?style=social&color=white)](https://github.com/intelowlproject/IntelOwl/stargazers)  
+- **[IntelOwl (intelowlproject/IntelOwl)](https://github.com/intelowlproject/IntelOwl)** [![GitHub_Stars](https://img.shields.io/github/stars/intelowlproject/IntelOwl?style=social&color=white)](https://github.com/intelowlproject/IntelOwl/stargazers)  
   Open-source OSINT and threat intelligence orchestrator aggregating 150+ analyzers for files, IPs, domains, and hashes at scale.
 
-- **[Velociraptor (Velocidex/velociraptor)](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor (Velocidex/velociraptor)](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source endpoint visibility, DFIR collection, and threat-hunting platform using VQL (Velociraptor Query Language).
 
-- **[FireHOL IP Lists (irehol/blocklist-ipsets)](https://github.com/firehol/blocklist-ipsets)** [![GitHub stars](https://img.shields.io/github/stars/firehol/blocklist-ipsets?style=social&color=white)](https://github.com/firehol/blocklist-ipsets/stargazers)  
+- **[FireHOL IP Lists (irehol/blocklist-ipsets)](https://github.com/firehol/blocklist-ipsets)** [![GitHub_Stars](https://img.shields.io/github/stars/firehol/blocklist-ipsets?style=social&color=white)](https://github.com/firehol/blocklist-ipsets/stargazers)  
   Curated open-source repository aggregating and deduplicating hundreds of high-confidence malicious IP, botnet, and C2 threat intelligence blocklists.
 
-- **[TheHive (TheHive-Project/TheHive)](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+- **[TheHive (TheHive-Project/TheHive)](https://github.com/TheHive-Project/TheHive)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Scalable, open-source Security Incident Response Platform (SIRP) tightly integrated with MISP and Cortex for collaborative DFIR case management.
 
-- **[CAPEv2 (kevoreilly/CAPEv2)](https://github.com/kevoreilly/CAPEv2)** [![GitHub stars](https://img.shields.io/github/stars/kevoreilly/CAPEv2?style=social&color=white)](https://github.com/kevoreilly/CAPEv2/stargazers)  
+- **[CAPEv2 (kevoreilly/CAPEv2)](https://github.com/kevoreilly/CAPEv2)** [![GitHub_Stars](https://img.shields.io/github/stars/kevoreilly/CAPEv2?style=social&color=white)](https://github.com/kevoreilly/CAPEv2/stargazers)  
   Leading open-source automated malware detonation and dynamic analysis sandbox (Cuckoo successor) extracting behavioral IOCs, network PCAPs, and unpacked payloads.
 
-- **[Shuffle (Shuffle/Shuffle)](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+- **[Shuffle (Shuffle/Shuffle)](https://github.com/Shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   Open-source Security Orchestration, Automation, and Response (SOAR) platform automating threat intel enrichment and incident workflows.
 
-- **[Yeti (yeti-platform/yeti)](https://github.com/yeti-platform/yeti)** [![GitHub stars](https://img.shields.io/github/stars/yeti-platform/yeti?style=social&color=white)](https://github.com/yeti-platform/yeti/stargazers)  
+- **[Yeti (yeti-platform/yeti)](https://github.com/yeti-platform/yeti)** [![GitHub_Stars](https://img.shields.io/github/stars/yeti-platform/yeti?style=social&color=white)](https://github.com/yeti-platform/yeti/stargazers)  
   Fast, developer-friendly open-source threat intelligence repository organizing observables, TTPs, malware families, and automated enrichment workflows.
 
-- **[DFIR-IRIS (dfir-iris/iris-web)](https://github.com/dfir-iris/iris-web)** [![GitHub stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
+- **[DFIR-IRIS (dfir-iris/iris-web)](https://github.com/dfir-iris/iris-web)** [![GitHub_Stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
   Collaborative open-source incident response platform helping DFIR teams track IOCs, timelines, and case artifacts.
 
-- **[AIL Project (il-project/ail-framework)](https://github.com/ail-project/ail-framework)** [![GitHub stars](https://img.shields.io/github/stars/ail-project/ail-framework?style=social&color=white)](https://github.com/ail-project/ail-framework/stargazers)  
+- **[AIL Project (il-project/ail-framework)](https://github.com/ail-project/ail-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/ail-project/ail-framework?style=social&color=white)](https://github.com/ail-project/ail-framework/stargazers)  
   Open-source modular framework analyzing unstructured information leaks, pastes, and Tor/dark-web onion streams.
 
-- **[MITRE ATT&CK STIX Data (mitre-attack/attack-stix-data)](https://github.com/mitre-attack/attack-stix-data)** [![GitHub stars](https://img.shields.io/github/stars/mitre-attack/attack-stix-data?style=social&color=white)](https://github.com/mitre-attack/attack-stix-data/stargazers)  
+- **[MITRE ATT&CK STIX Data (mitre-attack/attack-stix-data)](https://github.com/mitre-attack/attack-stix-data)** [![GitHub_Stars](https://img.shields.io/github/stars/mitre-attack/attack-stix-data?style=social&color=white)](https://github.com/mitre-attack/attack-stix-data/stargazers)  
   Official machine-readable STIX 2.1 repository of adversary tactics, techniques, threat groups, and software for structuring threat intelligence platforms.
 
 ## ⭐ Star History
